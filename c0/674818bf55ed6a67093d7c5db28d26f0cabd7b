@@ -1,0 +1,19 @@
+.github/workflows/backward-compatibility.yml
+  s_4fb5331ffffd93::t_476984d064afe7 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c0674818bf55ed6a67093d7c5db28d26f0cabd7b",
+  "prompts": {},
+  "sessions": {
+    "s_4fb5331ffffd93": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796896836280",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
