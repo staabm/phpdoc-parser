@@ -1,0 +1,19 @@
+.github/workflows/test-slevomat-coding-standard.yml
+  s_1d715a9d4d4915::t_efaaf79ace0eb3 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "418f688251acbec769fad989f61b31f1640f5e8e",
+  "prompts": {},
+  "sessions": {
+    "s_1d715a9d4d4915": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "6b847907-f281-4b84-b9a1-35ad15f860dd",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <47448731+clxmstaab@users.noreply.github.com>"
+    }
+  }
+}
